@@ -1,0 +1,66 @@
+{
+  "project": "Graph2Edits-PairDepth-E123-v1",
+  "version": "1.0.0",
+  "frozen_utc_date": "2026-12-20",
+  "status": "OFFLINE_CODE_ONLY_PENDING_AUTHORIZED_EXECUTION",
+  "prior_valid_exposure": true,
+  "radius": 2,
+  "sizes": {
+    "train": 39985,
+    "valid": 4998
+  },
+  "block": 64,
+  "train": "reference only",
+  "valid": "reference and archived Bpub FREE replay",
+  "held_out": false,
+  "forward": false,
+  "training": false,
+  "chemistry": "archived per-reference predicate strata only, missing stays unknown",
+  "primary": {
+    "E1": "blind raw S3 -> SJ2 on isolated_small and small_degree_le5; M3 -> MJ2 on isolated_small; ordered W3 -> ordered F2 on small",
+    "E2": "state-local initial ties, native and purely symbolic partitions, exact minimum paid rounds, unlimited weak closure and repeated full-strong descent; directed control",
+    "E3": "B = native+S2; C = B+SJ2; Cj via common coarsening with B+Pj; gold log class size floors next/previous, FREE copy bounds each vs B"
+  },
+  "details": {
+    "small": "cycles of lengths 3 to 5 pairwise edge-disjoint",
+    "isolated_small": "each length 3-5 cycle shares no edge with any other cycle of length <=6",
+    "strong": "weak plus joint, independent recursion",
+    "ordered": "oriented by existing bond table, endpoints increasing native atom index",
+    "beta": "cost one per synchronous strong round on the whole support; weak rounds free",
+    "unit": "site pairs once per state; labels are not repeated in the site totals",
+    "free_missing": "discard incomplete trajectory frames for E1/E2, retain full N and always charge any replay gap in E3",
+    "score_family": "fixed B masses, preserve ratios in every positive child, keep zeros fixed, copy atoms and termination; coupled tie behavior. No free score reconstruction or numeric gain",
+    "empty": "null, not a success",
+    "t3_gate": "historical old metrics only, ref_valid+free_valid 000000. No threshold selection on new outcomes.",
+    "extra": "Sensitivity excludes 63 valid products shared with the frozen train reference set. Same valid, not an independent test.",
+    "cycle_pops": 100000,
+    "symmetry_trials": 20000
+  },
+  "limits": {
+    "workers": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "default_workers": 2,
+    "threads_per_worker": 1,
+    "bytes_per_worker": 8589934592,
+    "model_import": false,
+    "external_upload": false,
+    "free_scores": false
+  },
+  "legacy_indexes": {
+    "P1": "99a442db0318fc9f90bd24a79e7141766cefb9c59c8aa0b8c5f313e7267f3588",
+    "P1_summary": "0c1f68ff1b44b712c0767efbbc4163ec50fa6c7114258769dab3b58f303b8598",
+    "P2": "7440c950634c6c5140dd6b72431f400d2e06d4f0c72eedecb9be30c4052767c6",
+    "P3": "820c6934ef9960fc80206d34806f586e008566ee79b105be6f176959ca819ee8",
+    "audit": "8a2cbb8171a6dbaf118c8eb7e4305772b86c7d5402c3a557ee254f6b7c67adac",
+    "audit_lock": "a10395d53155252c090907545ddc3e8a59efda1c272639ff0b23485d11e966e8"
+  },
+  "helpers": {
+    "chem": "b5b5d5e3acf13e40bb5f35a5320fe8fe34c18e237efb8c25b6a0905a0137724a",
+    "mol_features": "672835415070438a04e74ecd0511e33c41b42c747a936096d7733fbee1d5036f",
+    "reaction_actions": "af0bf6d3636ee558ce744a4ea82af75800730558b3b4c5aabc7827f16ba3a319"
+  }
+}
